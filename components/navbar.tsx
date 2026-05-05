@@ -9,6 +9,7 @@ const navLinks = [
   { href: "#about", label: "About" },
   { href: "#discord", label: "Discord" },
   { href: "#join", label: "Join Us" },
+  { href: "/auth/login", label: "Clan Area" },
 ];
 
 export function Navbar() {
