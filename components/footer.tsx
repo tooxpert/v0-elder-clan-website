@@ -41,7 +41,7 @@ export function Footer() {
 
           {/* Social */}
           <a
-            href="https://discord.gg/your-invite"
+            href="https://discord.gg/NdhYzYm6a"
             target="_blank"
             rel="noopener noreferrer"
             className="p-3 bg-card border border-border rounded-lg hover:border-primary/50 transition-colors"

@@ -45,7 +45,7 @@ export function Navbar() {
               asChild
             >
               <a
-                href="https://discord.gg/your-invite"
+                href="https://discord.gg/NdhYzYm6a"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-2"
@@ -86,7 +86,7 @@ export function Navbar() {
               asChild
             >
               <a
-                href="https://discord.gg/your-invite"
+                href="https://discord.gg/NdhYzYm6a"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center justify-center gap-2"
